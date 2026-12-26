@@ -1,0 +1,70 @@
+/* Цветовые переменные для светлой и тёмной темы. */
+:root {
+  color-scheme: light;
+
+  --font-base: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+
+  --color-bg: #f6f6f6;
+
+  --color-brand: #00c4cf;
+  --color-brand-2: #2ab0e7;
+  --color-brand-soft: #e6f9fb;
+  --color-surface: #ffffff;
+  --color-text: #17191e;
+  --color-text-soft: #2e333c;
+  --color-muted: #566072;
+  --color-border: #d3d7df;
+  --color-border-strong: #b6bdca;
+
+  --color-accent: #1c5fd0;
+  --color-accent-hover: #17499f;
+  --color-accent-soft: #eaf1fd;
+  --color-on-accent: #ffffff;
+
+  --color-best: #eff8f1;
+  --color-best-border: #b9ddc4;
+  --color-success: #1a7f3c;
+  --color-warning: #b45309;
+
+  --color-media: #ffffff;
+  --color-price: #1a5fbb;
+  --color-skeleton-a: #eceef2;
+  --color-skeleton-b: #e1e5ea;
+  --color-overlay: rgba(28, 30, 33, 0.5);
+
+  --radius: 4px;
+  --container: 1200px;
+  --header-height: 60px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #14161a;
+
+  --color-brand: #0b8f99;
+  --color-brand-2: #1d7fa8;
+  --color-brand-soft: #10333a;
+  --color-surface: #1c1f25;
+  --color-text: #f1f3f8;
+  --color-text-soft: #d5dae4;
+  --color-muted: #aab4c6;
+  --color-border: #343b47;
+  --color-border-strong: #4a5464;
+
+  --color-accent: #6f8cff;
+  --color-accent-hover: #8aa2ff;
+  --color-accent-soft: #232a44;
+  --color-on-accent: #10131a;
+
+  --color-best: #1b2a22;
+  --color-best-border: #2f5a41;
+  --color-success: #5cc98d;
+  --color-warning: #e0a45a;
+
+  --color-media: #ffffff;
+  --color-price: #8caeff;
+  --color-skeleton-a: #232730;
+  --color-skeleton-b: #2b313b;
+  --color-overlay: rgba(0, 0, 0, 0.65);
+}

@@ -1,0 +1,38 @@
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Локальные инструменты и рабочие материалы
+.dsh-office-*/
+.edge-cdp/
+.edge-cdp2/
+_local/
+
+# Python-окружение и инструменты
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Секреты и локальные данные backend
+.env
+.env.*
+api/name_cache.json
+api/wb_baskets.json
+api/items.db
+api/_smoke_out.txt
+
+# Временные файлы, логи и резервные копии
+api/.tmp/
+*.log
+*.bak
+
+# Отчёты, которые создают тесты (docs/report с итоговым отчётом не игнорируется)
+docs/report/*_test.*
+docs/report/*_tests.*
